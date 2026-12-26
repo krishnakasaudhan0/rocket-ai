@@ -1,0 +1,8 @@
+mission_id,date,reward,steps,final_speed,final_angle,angular_velocity,left_leg_contact,right_leg_contact,successful,status
+52e3c8d9,2026-12-05 20:13:20,275.72,359,0.0,-0.0035,0.0,1,1,True,SUCCESS
+c263ceca,2026-12-05 20:13:36,255.67,369,0.0,-0.0016,0.0,1,1,True,SUCCESS
+e2d37619,2026-12-05 20:16:29,262.55,391,0.0,-0.0012,0.0,1,1,True,SUCCESS
+0fd056f9,2026-12-06 08:49:04,242.41,338,0.0,-0.0015,0.0,1,1,True,SUCCESS
+fb96095e,2026-12-06 08:49:24,266.19,321,0.0,-0.0025,0.0,1,1,True,SUCCESS
+1b4e7dc9,2026-12-06 08:59:46,259.45,316,0.0,-0.0031,0.0,1,1,True,SUCCESS
+ad06b06d,2026-12-06 09:10:00,245.68,333,0.0,-0.0052,0.0,1,1,True,SUCCESS
